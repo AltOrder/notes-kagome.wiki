@@ -22,13 +22,15 @@ docker run -d \
 ```
 
 ## Things to change
-- Important: Change 111.111.111.111 to your public ip.
+- **Important**: Change ``111.111.111.111`` to your public ip.
 - Change the name ``KagomeNode`` to your telemetry name.
 - Ports are standard (30333, 9933, 9615).
 - Telemetry only to polkadot.io, not 1kv since we are not production ready.
-- Syncing is Full which proceeds from first to last block. This can be changed to Fast to get to the tip of the chain faster followed by a backfill.
+- Syncing is Full which proceeds from first to last block. This can be changed to Fast to get to the tip of the chain faster followed by a backfill. 
 
 ## Remarks
-- July 20: the standard docker images ``soramitsu/kagome:latest`` have a [bug](https://github.com/soramitsu/kagome/issues/1694) that does not allow to restart ``kagome``. This is due not-working pruning code.
+- July 17: the standard docker images ``soramitsu/kagome:latest`` have a [bug](https://github.com/soramitsu/kagome/issues/1694) that does not allow to restart ``kagome``. This is due to as of yet not working pruning code.
 - The docker image ``kamilsa/kagome:affcdc0c`` from one of Kagome's lead developers has no pruning and works for archive mode.
 - You need a lot of disk space: 2 TB.
+- Syncing is slow (several days, possibly weeks).
+- The Fast syncing nodes crashes regularly, but can resume on restart.
