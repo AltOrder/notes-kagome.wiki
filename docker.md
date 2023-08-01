@@ -31,7 +31,7 @@ docker run -d \
 ## Remarks
 - July 17: the standard docker images ``soramitsu/kagome:latest`` have a [bug](https://github.com/soramitsu/kagome/issues/1694) that does not allow to restart ``kagome``. This is due to as of yet not working pruning code.
 - The docker image ``kamilsa/kagome:affcdc0c`` from one of Kagome's lead developers has no pruning and ~~works for archive mode~~. 
-- July 31: The docker image ``kamilsa/kagome:affcdc0c`` fails at #8138862.
+- July 31: The docker image ``kamilsa/kagome:affcdc0c`` fails at #8138862. Snapshot is available [here](snapshots).
 - You need a lot of disk space: 2 TB.
 - Syncing is slow (several days, possibly weeks).
 - The Fast syncing nodes crashes regularly, but can resume on restart.
